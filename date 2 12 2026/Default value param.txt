@@ -1,0 +1,1 @@
+Assigning a default value to parameter which is used when no argument is passed.

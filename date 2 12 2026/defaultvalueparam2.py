@@ -3,4 +3,4 @@
 def showname(fname="Basistha",lname="Mohanta"):
     print("Hello", fname,lname)
 
-showname()
+showname("A","B")

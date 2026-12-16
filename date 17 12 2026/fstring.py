@@ -1,2 +1,2 @@
-txt ="The price is 60 rupee"
-print(txt)
+money=60
+print(f"The price is {money} rupee")

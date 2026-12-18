@@ -27,6 +27,6 @@ def decorator(func):
 def hello():
     print("Hello GIFTIANS")
 
-(hello)
+hello()
 
 """

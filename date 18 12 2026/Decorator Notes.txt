@@ -1,1 +1,1 @@
-Decorator is a function that takes another function as input and returns a new value.
+Decorator is a function that takes another function as input and returns a new function.
